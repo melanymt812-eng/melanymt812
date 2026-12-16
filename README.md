@@ -1,6 +1,6 @@
 ## Hello, my name is Melany !
 
-+ Computer Science student at RCNJ.
++ IT Management student at RCNJ.
 + A.S. Information Systems
 
 
